@@ -41,6 +41,20 @@ function MainCard() {
                 github
               </Link>
             </li>
+            <li>
+              {" "}
+              my{" "}
+              <Link
+                href="/jason-ho-resume-2026.pdf"
+                style={{
+                  color: "transparent",
+                  backgroundImage: "linear-gradient(#e66465, #9198e5)",
+                  backgroundClip: "text",
+                }}
+              >
+                cv
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
