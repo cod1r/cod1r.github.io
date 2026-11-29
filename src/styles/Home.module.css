@@ -147,3 +147,16 @@ a.secondary {
   padding: 0.1em 0.4em;
   border-radius: 6px;
 }
+
+.selfie {
+  border-radius: 10%;
+  shape-outside: url("/selfie.png");
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.mainCard {
+  display: flex;
+  align-items: start;
+  max-width: 500px;
+}
